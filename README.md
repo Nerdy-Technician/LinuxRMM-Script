@@ -2,6 +2,10 @@
 
 # TacticalRMM Agent Installation & Management Script
 
+<p align="center">
+  <a href="https://discord.gg/FhwKMgupxB"><img src="https://raw.githubusercontent.com/Nerdy-Technician/NerdyStore/main/.github/discord-button.svg" alt="Join the Discord" height="56"></a>
+</p>
+
 This repository contains a **one-line installation, update, and removal script** for the TacticalRMM agent on Linux systems.
 ---
 :warning:This Project is in no way affiliated with the TRMM Team 
